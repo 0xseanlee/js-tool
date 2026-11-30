@@ -1,0 +1,1 @@
+(async()=>{try{const u='https://raw.githubusercontent.com/0xseanlee/js-tool/main/auto-ink.js?t='+Date.now()+'-'+Math.random().toString(36).slice(2);const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);(0,eval)(await r.text())}catch(e){alert('Auto Ink Loader: '+e.message)}})();
